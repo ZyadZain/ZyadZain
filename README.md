@@ -1,6 +1,6 @@
 # Salut, moi c'est Zyad 👋
 
-Étudiant en informatique (Bachelor, 3ᵉ année), apprenti développeur backend avec Laravel et
+Étudiant en informatique (1ère année de Mastère), apprenti développeur backend avec Laravel et
 passionné par la cybersécurité. J'aime comprendre les
 fondations de chaque choses afin de mieux de comprendre leur fonctionnement et imaginer ce qu'ils peuvent encore devenir.
 
